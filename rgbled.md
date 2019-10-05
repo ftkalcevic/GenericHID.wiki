@@ -1,9 +1,9 @@
 
 
 
-<p>RGB LEDs are <a href="leds.md">LEDs</a> that contain three independent LEDs in the one package; a
+<p>RGB LEDs are <a href="leds">LEDs</a> that contain three independent LEDs in the one package; a
 Red, Green and Blue LED, making this a 4 legged LED (or sometimes 6 legs if a
-common leg isn't used).&nbsp; As with the <a href="tricolourled.md">Tri-colour LEDs</a>, these LEDs can be
+common leg isn't used).&nbsp; As with the <a href="tricolourled">Tri-colour LEDs</a>, these LEDs can be
 either common cathode, or common anode.</p>
 <p><img border="0" src="rgbledsch.png" width="277" height="121"></p>
 <p>Three <a href="leds.htm#clr">current limiting resistors</a> are needed, one on each LED.&nbsp; Also,
@@ -61,10 +61,10 @@ current limiting resistors</a>.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the LED.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the LED.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Type">Type</h3>
-<p>Whether the <a href="leds.htm">anodes</a> or the <a href="leds.md">cathodes</a> of the internal diodes are connected together.</p>
+<p>Whether the <a href="leds.htm">anodes</a> or the <a href="leds">cathodes</a> of the internal diodes are connected together.</p>
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
@@ -72,8 +72,8 @@ See the section on <a href="hardware.htm#current">Power</a> for more information
 
 
 <h2>See Also</h2>
-<p><a href="led.htm">LED</a>, <a href="bicolourled.htm">Bicolour LED</a>, <a href="tricolourled.md">Tri-colour LED</a>,
-<a href="leds.md">LEDs</a> </p>
+<p><a href="led.htm">LED</a>, <a href="bicolourled.htm">Bicolour LED</a>, <a href="tricolourled">Tri-colour LED</a>,
+<a href="leds">LEDs</a> </p>
 
 
 

@@ -1,6 +1,6 @@
 
 
-<p>This is a stock <a href="at90usbkey.md">AT90USBKey</a> demo board without any modifications.&nbsp; This
+<p>This is a stock <a href="at90usbkey">AT90USBKey</a> demo board without any modifications.&nbsp; This
 seriously limits the number of free I/O pins available.&nbsp; See the section,
 <a href="hardware.htm#reclaiming">Reclaiming Pins</a>, for information on how to
 recover some pins.</p>
@@ -11,7 +11,7 @@ recover some pins.</p>
 <p>The name of the USB HID device that will appear when listed by the host computer.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Device.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Device.  See <a href="usages">Usages</a> for more information.</p>
 <p>Be careful when setting this parameter.  The default setting of
 <b>Generic Desktop Controls:Multi-axis Controller</b> is fine and
 should not need changing.  Setting it to a <b>Mouse</b> or <b>Pointer</b> device
@@ -20,10 +20,10 @@ Set it to
 <b>Generic Desktop Controls:Joystick</b> to make it appear as a game controller.</p>
 
 <h3 id="Voltage">Voltage</h3>
-<p>Is the microcontroller 5v or 3.3v? See <a href="hardware.md">Hardware Design Decisions</a> for more information.</p>
+<p>Is the microcontroller 5v or 3.3v? See <a href="hardware">Hardware Design Decisions</a> for more information.</p>
 
 <h3 id="Power-Source">Power-Source</h3>
-<p>Is the USB device powered via the USB Bus or does it use an external supply. See <a href="hardware.md">Hardware Design Decisions</a> for more information.</p>
+<p>Is the USB device powered via the USB Bus or does it use an external supply. See <a href="hardware">Hardware Design Decisions</a> for more information.</p>
 
 <h3 id="Interval">Interval</h3>
 <p>The interval, in milliseconds, at which the PC polls the HID device
@@ -44,7 +44,7 @@ debugging.  The higher the number the more debug (max 100).
 
 <h3 id="UseStatusLEDs">Use Status LEDs</h3>
 <p>Use the default AT90USBKey LEDs as indicators of the USB status.  There are 2
-<a href="tricolourled.md">tri-colour LEDs</a>, LED1, LED2 on ports PD4/PD5, PD6/PD7.
+<a href="tricolourled">tri-colour LEDs</a>, LED1, LED2 on ports PD4/PD5, PD6/PD7.
 These can be used show the status of the USB connection... </p>
 <table cellpadding="3">
 <tr>
@@ -108,21 +108,21 @@ appear as a hat switch and button in the USB HID Device.</p>
 HID Device.</p>
 <h3 id="SerialNo">SerialNo</h3><p>A unique serial number of the device. </p>
 <h3 id="Timer1">Timer1</h3><p>Timer1 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Three
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Three
 outputs, PB5(OC1A), PB6(OC1B), PB7(OC1C) are derived from Timer 1.&nbsp; If a
 PWM output is placed on one of these pins, they will all share the same base
-frequency and resolution.&nbsp; See <a href="timers.md">Timers</a> for more
+frequency and resolution.&nbsp; See <a href="timers">Timers</a> for more
 information.</p>
 <h3 id="Timer2">Timer2</h3><p>Timer2 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Two outputs, PB4(OC2A),
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Two outputs, PB4(OC2A),
 and PD1(OC2B) are derived from Timer 2.&nbsp; If a PWM output is placed on one
 of these pins, they will all share the same base frequency and resolution.&nbsp;
-See <a href="timers.md">Timers</a> for more information.</p>
+See <a href="timers">Timers</a> for more information.</p>
 <h3 id="Timer3">Timer3</h3><p>Timer3 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Three
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Three
 outputs, PC6(OC3A), PC5(OC3B), and PC4(OC3C) are derived from Timer 3.&nbsp; If
 a PWM output is placed on one of these pins, they will all share the same base
-frequency and resolution.&nbsp; See <a href="timers.md">Timers</a> for more
+frequency and resolution.&nbsp; See <a href="timers">Timers</a> for more
 information.</p>
 
 

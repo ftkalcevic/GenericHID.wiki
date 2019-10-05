@@ -38,7 +38,7 @@ averages 4 samples.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Potentiometer.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Potentiometer.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Bits">Bits</h3>
 <p>ADC resolution the Potentiometer voltage is returned as.&nbsp; 8 bits returns
@@ -58,7 +58,7 @@ The values range from 0-1023, the full sample range of the 10bit ADC.
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the potentiometer in mA.  This is used to estimate the USB power draw.&nbsp;
-See the section on <a href="power.md">Power</a> for more information.</p>
+See the section on <a href="power">Power</a> for more information.</p>
 <p> The current can be calculated by dividing the power supply voltage by the
 potentiometer resistance.&nbsp; V/R will give the current in amps, so it must be
 multiplied by 1000 to get mA.</p>

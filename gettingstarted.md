@@ -126,7 +126,7 @@ Being
 a secure operating system, linux will not let just any application directly
 access a USB device.&nbsp; Permissions must be set so Generic HID can access the
 device while it is a HID device, and when it is program mode.&nbsp; See this
-<a href="linuxpermissions.md">section</a> for details on how to set up
+<a href="linuxpermissions">section</a> for details on how to set up
 permissions.</p>
 <h2 id=programming>Programming</h2>
 <p>In Generic HID, select the Microcontroller | Program... menu option.&nbsp;

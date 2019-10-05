@@ -265,7 +265,7 @@ inputs.</p>
 </table>
 <h2><br>
 &lt;TricolourLED&gt;</h2>
-<p>Used to describe a <a href="tricolourled.md">tri-colour LED</a>.&nbsp; This
+<p>Used to describe a <a href="tricolourled">tri-colour LED</a>.&nbsp; This
 is a 2 bit (4 value) HID output.</p>
 <h3>Attributes</h3>
 <table border="1" width="100%" id="table6">
@@ -576,7 +576,7 @@ output.</p>
 </table>
 <h2><br>
 &lt;BicolourLED&gt;</h2>
-<p>Used to define a <a href="bicolourled.md">bi-colour</a> LED output.&nbsp;
+<p>Used to define a <a href="bicolourled">bi-colour</a> LED output.&nbsp;
 This is a 2-bit, 3 value output.</p>
 <h3>Attributes</h3>
 <table border="1" width="100%" id="table12">
@@ -693,7 +693,7 @@ an n-bit HID input.</p>
 </tr>
 </table>
 <h2>Example</h2>
-<p>This example is of my first <a href="samples.md">CNC pendant</a>.</p>
+<p>This example is of my first <a href="samples">CNC pendant</a>.</p>
 
 <font SIZE="2" COLOR="#0000ff">
 <p>&lt;!</font><font SIZE="2" COLOR="#a31515">DOCTYPE</font><font SIZE="2" COLOR="#0000ff">

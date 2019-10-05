@@ -10,13 +10,13 @@ of the signal is 1 / period, where the period is in seconds.&nbsp; In the
 example above, the pulse width, or duty cycle, is about 66%.</p>
 <p>The frequency of the PWM signal and the resolution of the pulse width are
 defined as characteristics of the microcontroller.&nbsp; See the section on
-<a href="timers.md">timers</a> for more information.</p>
+<a href="timers">timers</a> for more information.</p>
 <p>The frequency of the PWM signal can be configured to be anything from 0.1Hz
 to 4MHz.&nbsp; For controlling LED brightness anything above 1kHz is fine.</p>
 <p>So what is a PWM signal used for?&nbsp; In a HID device, they can be used for
-driving LEDs and other external loads.&nbsp; Hooking up an <a href="rgbled.md">
+driving LEDs and other external loads.&nbsp; Hooking up an <a href="rgbled">
 RGB LED</a> to 3 PWM outputs will give infinite colour control of the LED.&nbsp;
-The PWM signal can also be used to adjust the brightness of an <a href="lcd.md">
+The PWM signal can also be used to adjust the brightness of an <a href="lcd">
 LCD</a> backlight.&nbsp; Beware of the current limitations of the
 microcontroller - it is not powerful enough to drive the LCD backlight directly.&nbsp;
 A switching circuit using a transistor of FET should be used.&nbsp; For
@@ -35,7 +35,7 @@ PB7, PB4, PD1, PC6,&nbsp; PC5 or PC4.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Timer.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Timer.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Frequency">Frequency</h3>
 <p>The frequency of the PWM output.  This is defined in the microcontroller timer setting, shown here for convenience.</p>

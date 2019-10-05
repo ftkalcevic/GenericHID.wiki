@@ -9,11 +9,11 @@
 <li><a href="#history">Change History</a></li>
 <li><a href="#knownissues">Known Issues</a></li>
 </ul>
-<li><a href="hardware.md">USB Hardware</a></li>
-<li><a href="generichid.md">Using Generic HID</a></li>
-<li><a href="gettingstarted.md">Getting Started</a></li>
-<li><a href="samples.md">Samples</a></li>
-<li><a href="troubleshooting.md">Trouble Shooting</a></li>
+<li><a href="hardware">USB Hardware</a></li>
+<li><a href="generichid">Using Generic HID</a></li>
+<li><a href="gettingstarted">Getting Started</a></li>
+<li><a href="samples">Samples</a></li>
+<li><a href="troubleshooting">Trouble Shooting</a></li>
 </ol>
 
 <h2 id=introduction>Introduction</h2>
@@ -51,19 +51,19 @@ Number</b></td>
 <td><b>Description</b></td>
 </tr>
 <tr>
-<td><a href="at90usbkey.md">at90usb1287</a></td>
+<td><a href="at90usbkey">at90usb1287</a></td>
 <td>1</td>
 <td>This is the microcontroller that does all the work.&nbsp; It has 48
 multi-use I/O pins.&nbsp; Currently this is the only type supported.</td>
 </tr>
 <tr>
-<td><a href="pot.md">Potentiometer</a></td>
+<td><a href="pot">Potentiometer</a></td>
 <td>8<sup>1</sup></td>
 <td>A potentiometer is a variable input component, typically found on a
 joystick axis, but the term here means any analogue input.</td>
 </tr>
 <tr>
-<td><a href="digitalencoder.md">Digital Encoder</a></td>
+<td><a href="digitalencoder">Digital Encoder</a></td>
 <td>8<sup>1</sup></td>
 <td>An encoder spins like a potentiometer, provides relative movement
 information, rather than absolute position.&nbsp; Currently only digital
@@ -71,25 +71,25 @@ type encoders are supported.&nbsp; Mechanical devices that require
 pull-up resistors and debouncing will not work reliably.</td>
 </tr>
 <tr>
-<td><a href="button.md">Push Button</a></td>
+<td><a href="button">Push Button</a></td>
 <td>48<sup>1</sup></td>
 <td>Individual push buttons.</td>
 </tr>
 <tr>
-<td><a href="keymatrix.md">Key Matrix Buttons</a></td>
+<td><a href="keymatrix">Key Matrix Buttons</a></td>
 <td>576<sup>1</sup></td>
 <td>More individual keys can be added if they are wired up in a matrix.&nbsp;
 A matrix with 4 rows and 4 columns, uses 4+4=8 I/O pins and provides
 4x4=16 buttons.&nbsp; </td>
 </tr>
 <tr>
-<td><a href="rotaryswitch.md">Rotary Selector Switches</a></td>
+<td><a href="rotaryswitch">Rotary Selector Switches</a></td>
 <td>24<sup>1</sup></td>
 <td>Rotary selector switches act like a multi state button.&nbsp; Each
 output state takes up 1 I/O pin.</td>
 </tr>
 <tr>
-<td><a href="codedrotaryswitch.md">Coded Rotary Switch</a></td>
+<td><a href="codedrotaryswitch">Coded Rotary Switch</a></td>
 <td>48<sup>1</sup></td>
 <td>Like the rotary selector switch above, but the output is binary
 encoded.&nbsp; For example, instead of requiring 4 I/O pins for 4
@@ -97,14 +97,14 @@ inputs, the coded switch can encoded the value into 2 binary bits, using
 up only 2 I/O pins.</td>
 </tr>
 <tr>
-<td><a href="lcd.md">LCD</a></td>
+<td><a href="lcd">LCD</a></td>
 <td>42<sup>1</sup></td>
 <td>Simple character based LCD display devices.&nbsp; These come in
 various configurations like 8x1, 16x2, 20x4, 40x2.&nbsp; 40x4 displays
 are supported as 2 displays.</td>
 </tr>
 <tr>
-<td><a href="lcdspi.md">LCD SPI</a></td>
+<td><a href="lcdspi">LCD SPI</a></td>
 <td>1<sup>1</sup></td>
 <td>A custom graphic LCD display interfaced via the SPI bus is
 supported.&nbsp; This is a custom display with 320x240 resolution with
@@ -113,43 +113,43 @@ supported.&nbsp; This is a custom display with 320x240 resolution with
 here</a>.</td>
 </tr>
 <tr>
-<td><a href="led.md">LED</a></td>
+<td><a href="led">LED</a></td>
 <td>48<sup>1</sup></td>
 <td>LEDs can be used for status indicators.&nbsp; Each LED takes up 1
 I/O pin.&nbsp; Beware of the maximum current draw.</td>
 </tr>
 <tr>
-<td><a href="bicolourled.md">Bi-Colour LED</a></td>
+<td><a href="bicolourled">Bi-Colour LED</a></td>
 <td>24<sup>1</sup></td>
 <td>These are devices with two LEDs installed in opposite directions in
 the one package.&nbsp; They can display 3 states - off, LED1, LED2.</td>
 </tr>
 <tr>
-<td><a href="tricolourled.md">Tri-Colour LED</a></td>
+<td><a href="tricolourled">Tri-Colour LED</a></td>
 <td>24<sup>1</sup></td>
 <td>These are devices with two independent LEDs installed in one
 package.&nbsp; They can display 4 states - off, LED1, LED2, LED1+LED2.</td>
 </tr>
 <tr>
-<td><a href="rgbled.md">RGB LED</a></td>
+<td><a href="rgbled">RGB LED</a></td>
 <td>16<sup>1</sup></td>
 <td>These are devices with three independent LEDs installed in one
 package, a Red, Green and Blue LED.&nbsp; They can display 8 states.</td>
 </tr>
 <tr>
-<td><a href="dirswitch.md">Directional Switch</a></td>
+<td><a href="dirswitch">Directional Switch</a></td>
 <td>24<sup>1</sup></td>
 <td>Also know as hat switches, these are pads, or joysticks, that
 indicate direction via switches.&nbsp; They can have 2, 4 or 8 buttons.</td>
 </tr>
 <tr>
-<td><a href="counter.md">Counter</a></td>
+<td><a href="counter">Counter</a></td>
 <td>1<sup>1</sup></td>
 <td>One millisecond accurate counter is supported.&nbsp; Examples of its
 use are to timestamp updates, or act as a watch dog.</td>
 </tr>
 <tr>
-<td><a href="pwm.md">PWM</a></td>
+<td><a href="pwm">PWM</a></td>
 <td>7<sup>1</sup></td>
 <td>The at90usb1287 microcontroller supports 8 PWM outputs.&nbsp; These
 can be used to drive LEDs at different intensities, eg RGB LEDs to give
@@ -301,7 +301,7 @@ sudo dpkg -i generichid_1.0_i386.deb
 sudo dpkg -r generichid
 </blockquote>
 <p><span style="background-color: #FFFFFF">Type generichid
-at the command line to run it.&nbsp; Check the section on <a href="linuxpermissions.md">linux permissions</a> if you
+at the command line to run it.&nbsp; Check the section on <a href="linuxpermissions">linux permissions</a> if you
 see permission or access denied errors in the terminal windows.</span></p>
 <h3>Source</h3>
 <p>The latest version of GenericHID (version 1.3 and later) is available as source
@@ -333,7 +333,7 @@ code only releases.&nbsp; In a terminal, download the tar file, and extract it..
 <tt>
 ~/generichid> generichid
 </tt>
-<p>Check the section on <a href="linuxpermissions.md">linux permissions</a> if you
+<p>Check the section on <a href="linuxpermissions">linux permissions</a> if you
 see permission or access denied errors in the terminal windows.</p>
 <h2 id=history>Change History</h2>
 <table cellpadding=5>

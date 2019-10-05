@@ -5,7 +5,7 @@ at90usb1287 microcontroller.&nbsp; It is also an inexpensive base to build a HID
 device.</p>
 <h2>Onboard resources</h2>
 <h3 id="LEDs">LEDs</h3>
-<p>There are two <a href="tricolourled.md">tri-coloured LEDs</a> on the board.&nbsp;
+<p>There are two <a href="tricolourled">tri-coloured LEDs</a> on the board.&nbsp;
 Their default use is to show the board status.&nbsp; They can be used as output
 values of a HID device.</p>
 <p></p>

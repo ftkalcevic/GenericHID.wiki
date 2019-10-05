@@ -1,7 +1,7 @@
 
 
 <p>There are two different types of bicolour LEDs.&nbsp; In my terminology, I
-call this one bi-colour, and the other <a href="tricolourled.md">tri-colour</a>.</p>
+call this one bi-colour, and the other <a href="tricolourled">tri-colour</a>.</p>
 <p>A bi-colour LED is a single LED package with two LEDs inside, installed
 in a loop.&nbsp; The component will have two legs, and will have a clear or
 frosted lens (plastic bit).</p>
@@ -28,15 +28,15 @@ limiting resistor.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the LED.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the LED.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
 See the section on <a href="hardware.htm#current">Power</a> for more information.</p>
 
 <h2>See Also</h2>
-<p><a href="led.htm">LED</a>, <a href="tricolourled.md">Tri-colour LED</a>,
-<a href="rgbled.htm">RGB LED</a>, <a href="leds.md">LEDs</a> </p>
+<p><a href="led.htm">LED</a>, <a href="tricolourled">Tri-colour LED</a>,
+<a href="rgbled.htm">RGB LED</a>, <a href="leds">LEDs</a> </p>
 
 
 

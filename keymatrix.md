@@ -18,25 +18,25 @@ different columns are pressed, no key will be shown as pressed.&nbsp; The key
 matrix is best used when it makes sense that only one key is pressed at the same
 time.&nbsp; If a button is required to be on all the time (toggle switch), or
 just a button that needs to be used in combination with others, a regular
-<a href="button.md">button</a> should be used.</p>
+<a href="button">button</a> should be used.</p>
 <h2>Properties</h2><h3 id="Name">Name</h3>
 <p>Components can be given an optional name.&nbsp; This is seen in the Test tab.  Not all applications support the name.&nbsp;
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="UsageMin">UsageMin</h3>
-<p>HID usage of the first key.  Other keys are number consecutively.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>HID usage of the first key.  Other keys are number consecutively.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Rows">Rows</h3>
 <p>The number of rows in the matrix.&nbsp; Note that the display of the key
 matrix isn't updated when the number of rows is changed.&nbsp; There is also a
 visual limit of 8 rows.&nbsp; If you need more than 8 rows, you'll need to
-define the device via an <a href="mcd.md">.mcd file</a>.</p>
+define the device via an <a href="mcd">.mcd file</a>.</p>
 
 <h3 id="Columns">Columns</h3>
 <p>The number of columns in the matrix. Note that the display of the key matrix
 isn't updated when the number of columns is changed.&nbsp; There is also a
 visual limit of 8 columns.&nbsp; If you need more than 8 columns, you'll need to
-define the device via an <a href="mcd.md">.mcd file</a></p>
+define the device via an <a href="mcd">.mcd file</a></p>
 
 <h3 id="KeyNames">Key Names</h3>
 <p>The optional user friendly name given to each key.&nbsp; This property is
@@ -44,12 +44,12 @@ edited in a separate dialog.</p>
 
 <h3 id="DebounceMs">Debounce (ms)</h3>
 <p>Waits for the mechanical switch stop bouncing before registering a switch closure.&nbsp; Enter the time to wait in milliseconds.
-See <a href="mechanicalswitches.md">Mechanical Switches</a> for more
+See <a href="mechanicalswitches">Mechanical Switches</a> for more
 information.</p>
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
-See the section on <a href="power.md">Power</a> for more information.&nbsp; A
+See the section on <a href="power">Power</a> for more information.&nbsp; A
 Key matrix uses virtual no current so this field can be set to 0.</p>
 
 

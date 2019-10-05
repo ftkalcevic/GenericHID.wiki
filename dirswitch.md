@@ -19,7 +19,7 @@ N,NW,W,S,SW,S,SE,E,NE.&nbsp; The application software can then convert these
 values into a directional angle (0-359&deg;). </p>
 <p>The directional switch typically uses mechanical switches, so a pull-up
 resistor and debouncing should be used.&nbsp; See
-<a href="mechanicalswitches.md">Mechanical Switches</a> for more information.</p>
+<a href="mechanicalswitches">Mechanical Switches</a> for more information.</p>
 <h2>Properties</h2>
 
 <h3 id="Name">Name</h3>
@@ -27,23 +27,23 @@ resistor and debouncing should be used.&nbsp; See
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Directional Switch.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Directional Switch.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Directions">Directions</h3>
 <p>The number of directions.</p>
 
 <h3 id="Pullup">Pull Up</h3>
 <p>Should the internal pullup resistor of the microcontroller be used.  Normally set to true when switching to ground.  See
-<a href="mechanicalswitches.md">Mechnical Switches</a> for more information.</p>
+<a href="mechanicalswitches">Mechnical Switches</a> for more information.</p>
 
 <h3 id="DebounceMs">Debounce (ms)</h3>
 <p>Waits for the mechanical switch stop bouncing before registering a switch closure.&nbsp; Enter the time to wait in milliseconds.
 See
-<a href="mechanicalswitches.md">Mechnical Switches</a> for more information.</p>
+<a href="mechanicalswitches">Mechnical Switches</a> for more information.</p>
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
-See the section on <a href="power.md">Power</a> for more information.</p>
+See the section on <a href="power">Power</a> for more information.</p>
 
 <p>Current drawn by switches is usually insignificant and can be set to 0.</p>
 

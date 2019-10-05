@@ -12,7 +12,7 @@ This could be useful for CNC pendant controls, that should shut down the system
 if a fault occurs.</p>
 <p>It can also be used to time between updates.&nbsp; For example, if the
 counter was set to count every 1ms, it could be used to time the rate of
-<a href="digitalencoder.md">encoder</a> pulses and determine the velocity of
+<a href="digitalencoder">encoder</a> pulses and determine the velocity of
 the dial.</p>
 
 <h2>Properties</h2>
@@ -22,7 +22,7 @@ the dial.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Counter.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Counter.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Period">Period</h3>
 <p>Period of the counter in milliseconds.  Every 'Period' ms, the counter ticks.

@@ -29,7 +29,7 @@ work correctly, debounce processing should be used process the A/B waveform.</p>
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Digital Encoder.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Digital Encoder.  See <a href="usages">Usages</a> for more information.</p>
 
 
 <h3 id="Bits">Bits</h3>
@@ -48,12 +48,12 @@ responsibility to keep count.</p>
 <p>Selecting this enables the internal pull-up resistor of the microcontroller.
 This is not required for digital encoders.  It may be used with mechanical encoders
 but may not work correctly because of the lack of debounce processing..  See
-<a href="mechanicalswitches.md">Mechanical Switches</a> for more information.</p>
+<a href="mechanicalswitches">Mechanical Switches</a> for more information.</p>
 
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
-See the section on <a href="power.md">Power</a> for more information.&nbsp; <i>
+See the section on <a href="power">Power</a> for more information.&nbsp; <i>
 As mentioned above, industrial style dials can use a large amount of current.</i></p>
 
 

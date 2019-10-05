@@ -23,7 +23,7 @@ told the method, it can make sure On means On.</p>
 <p>
 </p>
 <p>
-For more general information on LEDs, see the section on <a href="leds.md">LEDs</a>.</p>
+For more general information on LEDs, see the section on <a href="leds">LEDs</a>.</p>
 <h2>Properties</h2>
 
 <h3 id="Name">Name</h3>
@@ -31,7 +31,7 @@ For more general information on LEDs, see the section on <a href="leds.md">LEDs<
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the LED.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the LED.  See <a href="usages">Usages</a> for more information.</p>
 
 <h3 id="Source">Source</h3>
 <p>Defines whether the microcontroller sources or sinks the LED current.  This
@@ -42,8 +42,8 @@ is described above.</p>
 See the section on <a href="hardware.htm#current">Power</a> for more information.</p>
 
 <h2>See Also</h2>
-<p><a href="bicolourled.htm">Bicolour LED</a>, <a href="tricolourled.md">Tri-colour LED</a>,
-<a href="rgbled.htm">RGB LED</a>, <a href="leds.md">LEDs</a> </p>
+<p><a href="bicolourled.htm">Bicolour LED</a>, <a href="tricolourled">Tri-colour LED</a>,
+<a href="rgbled.htm">RGB LED</a>, <a href="leds">LEDs</a> </p>
 
 
 ;

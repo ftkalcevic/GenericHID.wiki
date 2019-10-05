@@ -77,7 +77,7 @@ USAGE_FONT_DATA		    <font color="#008000">// 5 bytes of font data, bit packed</
 Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the display.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the display.  See <a href="usages">Usages</a> for more information.</p>
 <p>Note- for an LCD display, this is fixed and cannot be changed.</p>
 
 <h3 id="Rows">Rows</h3>
@@ -103,7 +103,7 @@ Hidcomp/hidconfig supports names.</p>
 
 <h3 id="Current">Current</h3>
 <p> Defines the amount of electrical current used by the LED in mA.  This is used to estimate the USB power draw.&nbsp;
-See the section on <a href="power.md">Power</a> for more information.</p>
+See the section on <a href="power">Power</a> for more information.</p>
 <p> LCD displays use very little power to display the LCD text, typically 1-2mA.&nbsp;
 The LCD back light, however, are generally power hogs.</p>
 

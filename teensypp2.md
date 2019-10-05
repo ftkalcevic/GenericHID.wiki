@@ -17,7 +17,7 @@ The board is built and sold by <a href="http://www.pjrc.com/">PJRC</a>.
 <p>The name of the USB HID device that will appear when listed by the host computer.</p>
 
 <h3 id="Usage">UsagePage/Usage</h3>
-<p>The UsagePage and Usage of the Device.  See <a href="usages.md">Usages</a> for more information.</p>
+<p>The UsagePage and Usage of the Device.  See <a href="usages">Usages</a> for more information.</p>
 <p>Be careful when setting this parameter.  The default setting of
 <b>Generic Desktop Controls:Multi-axis Controller</b> is fine and
 should not need changing.  Setting it to a <b>Mouse</b> or <b>Pointer</b> device
@@ -59,21 +59,21 @@ debugging.  The higher the number the more debug (max 100).
 </table>
 <h3 id="SerialNo">SerialNo</h3><p>A unique serial number of the device. </p>
 <h3 id="Timer1">Timer1</h3><p>Timer1 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Three
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Three
 outputs, PB5(OC1A), PB6(OC1B), PB7(OC1C) are derived from Timer 1.&nbsp; If a
 PWM output is placed on one of these pins, they will all share the same base
-frequency and resolution.&nbsp; See <a href="timers.md">Timers</a> for more
+frequency and resolution.&nbsp; See <a href="timers">Timers</a> for more
 information.</p>
 <h3 id="Timer2">Timer2</h3><p>Timer2 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Two outputs, PB4(OC2A),
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Two outputs, PB4(OC2A),
 and PD1(OC2B) are derived from Timer 2.&nbsp; If a PWM output is placed on one
 of these pins, they will all share the same base frequency and resolution.&nbsp;
-See <a href="timers.md">Timers</a> for more information.</p>
+See <a href="timers">Timers</a> for more information.</p>
 <h3 id="Timer3">Timer3</h3><p>Timer3 configuration.  The Generic HID device
-<a href="pwm.md">PWM</a> outputs use shared timer resources.&nbsp; Three
+<a href="pwm">PWM</a> outputs use shared timer resources.&nbsp; Three
 outputs, PC6(OC3A), PC5(OC3B), and PC4(OC3C) are derived from Timer 3.&nbsp; If
 a PWM output is placed on one of these pins, they will all share the same base
-frequency and resolution.&nbsp; See <a href="timers.md">Timers</a> for more
+frequency and resolution.&nbsp; See <a href="timers">Timers</a> for more
 information.</p>
 
 

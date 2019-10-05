@@ -3,7 +3,7 @@
 <p>The microcontroller used by Generic HID, the Atmel AT90USB1287, has built in
 peripherals called timer/counters.&nbsp; As their name suggests, they can be
 used as timers, counters, and generators of precisely timed output patterns.&nbsp;
-Generic HID uses the timer/counters to produce the <a href="pwm.md">PWM</a>
+Generic HID uses the timer/counters to produce the <a href="pwm">PWM</a>
 output signals.</p>
 <p>There are 4 timer/counters...</p>
 <table cellpadding=4>
@@ -14,7 +14,7 @@ output signals.</p>
 <tr>
 <td>Timer/Counter 0</td>
 <td>Used internally for timing tasks.&nbsp; Also used to generate the
-<a href="counter.md">Counter</a> output.</td>
+<a href="counter">Counter</a> output.</td>
 </tr>
 <tr>
 <td>Timer/Counter 1</td>

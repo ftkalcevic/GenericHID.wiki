@@ -145,26 +145,26 @@ a Generic HID device.&nbsp; Tools are placed on the design surface by dragging
 them from the toolbar.</p>
 <table cellpadding=5 >
 <tr>
-<td><a href="at90usbkey.md"><img border="0" src="avrusbkeyicon.png" width="48" height="48"></a></td>
-<td><a href="stockusbkey.md">Stock AT90USBKey</a></td>
+<td><a href="at90usbkey"><img border="0" src="avrusbkeyicon.png" width="48" height="48"></a></td>
+<td><a href="stockusbkey">Stock AT90USBKey</a></td>
 <td>This is a stock AT90USBKey board.&nbsp; A large number of I/O pins
 are disabled because they are used by the demo peripherals.</td>
 </tr>
 <tr>
-<td><a href="strippedusbkey.md"><img border="0" src="avrusbkeyicon.png" width="48" height="48"></a></td>
-<td><a href="strippedusbkey.md">Stripped AT90USBKey</a></td>
+<td><a href="strippedusbkey"><img border="0" src="avrusbkeyicon.png" width="48" height="48"></a></td>
+<td><a href="strippedusbkey">Stripped AT90USBKey</a></td>
 <td>The stripped AT90USBKey has had most of the peripheral parts
 removed, reclaiming most of the I/O pins.</td>
 </tr>
 <tr>
-<td><a href="usbkeywithwings.md"><img border="0" src="avrusbkeywingsicon.png" width="48" height="48"></a></td>
-<td><a href="usbkeywithwings.md">Stripped AT90USBKey with wizbang wings</a></td>
+<td><a href="usbkeywithwings"><img border="0" src="avrusbkeywingsicon.png" width="48" height="48"></a></td>
+<td><a href="usbkeywithwings">Stripped AT90USBKey with wizbang wings</a></td>
 <td>This is a stripped AT90USBKey with wizbang wings attached.&nbsp; The
 pins are laid out according the positioning of the wizbang wings.</td>
 </tr>
 <tr>
-<td><a href="wizbangidc.md"><img border="0" src="avrusbkeywingsicon.png" width="48" height="48"></a></td>
-<td><a href="wizbangidc.md">Stripped AT90USBKey with wizbang wings and IDC connectors</a></td>
+<td><a href="wizbangidc"><img border="0" src="avrusbkeywingsicon.png" width="48" height="48"></a></td>
+<td><a href="wizbangidc">Stripped AT90USBKey with wizbang wings and IDC connectors</a></td>
 <td>This is a stripped AT90USBKey with wizbang wings attached. It also
 has standard 0.1x0.1 5x2 headers attached and a matching IDC connector
 is used to connect wires to the pins.&nbsp; The I/O pins on the board
@@ -173,56 +173,56 @@ ribbon cable.</td>
 </tr>
 <tr>
 <td><img border="0" src="generichid.1.0icon.png" width="48" height="48"></td>
-<td><a href="generichid.1.0.md">GenericHID 1.0 Custom Board</a></td>
+<td><a href="generichid.1.0">GenericHID 1.0 Custom Board</a></td>
 <td>This is a custom board.&nbsp; Similar to the AT90USBKey boards
-except it is a bigger, has screw terminals and <a href="power.md">high
+except it is a bigger, has screw terminals and <a href="power">high
 power switching</a>.</td>
 </tr>
 <tr>
-<td><a href="pot.md"><img border="0" src="potentiometericon.png" width="48" height="48"></a></td>
-<td><a href="pot.md">Potentiometer</a></td>
+<td><a href="pot"><img border="0" src="potentiometericon.png" width="48" height="48"></a></td>
+<td><a href="pot">Potentiometer</a></td>
 <td>A potentiometer.&nbsp; This device is used to represent any analogue
 input.&nbsp; This component can only connect to an ADC pin.</td>
 </tr>
 <tr>
-<td><a href="digitalencoder.md"><img border="0" src="digitalencodericon.png" width="48" height="48"></a></td>
-<td><a href="digitalencoder.md">Digital Encoder</a></td>
+<td><a href="digitalencoder"><img border="0" src="digitalencodericon.png" width="48" height="48"></a></td>
+<td><a href="digitalencoder">Digital Encoder</a></td>
 <td>A digital encoder.&nbsp; The two wires of the digital encoder, A and
 B, can only connect to interrupt ports.&nbsp; There are 16 interrupt
 ports.</td>
 </tr>
 <tr>
-<td><a href="button.md"><img border="0" src="pushbuttonicon.png" width="48" height="48"></a></td>
-<td><a href="button.md">Button</a></td>
+<td><a href="button"><img border="0" src="pushbuttonicon.png" width="48" height="48"></a></td>
+<td><a href="button">Button</a></td>
 <td>A regular button, or switch.&nbsp; This device is used to represent
 any single bit input.&nbsp; This can be a momentary&nbsp; push button,
 or a toggle switch.&nbsp; Usually wired so that the button shorts the
 pin to ground when pressed, using the internal pull-up resistor.&nbsp; </td>
 </tr>
 <tr>
-<td><a href="keymatrix.md"><img border="0" src="keymatrixicon.png" width="48" height="48"></a></td>
-<td><a href="keymatrix.md">Key Matrix</a></td>
+<td><a href="keymatrix"><img border="0" src="keymatrixicon.png" width="48" height="48"></a></td>
+<td><a href="keymatrix">Key Matrix</a></td>
 <td>The Key Matrix is used to wire up keypads, or to make efficient use
 of I/O pins to wire up a lot of buttons.</td>
 </tr>
 <tr>
-<td><a href="rotaryswitch.md"><img border="0" src="rotaryswitchicon.png" width="48" height="48"></a></td>
-<td><a href="rotaryswitch.md">Rotary Selector Switch</a></td>
+<td><a href="rotaryswitch"><img border="0" src="rotaryswitchicon.png" width="48" height="48"></a></td>
+<td><a href="rotaryswitch">Rotary Selector Switch</a></td>
 <td>A one-of-n selector switch.&nbsp; Uses the I/O pins inefficiently.&nbsp;
 One pin is used for each option.</td>
 </tr>
 <tr>
 <td>
-<a href="codedrotaryswitch.md">
+<a href="codedrotaryswitch">
 <img border="0" src="codedrotaryswitchicon.png" width="48" height="48"></a></td>
-<td><a href="codedrotaryswitch.md">Coded Rotary Selector Switch</a></td>
+<td><a href="codedrotaryswitch">Coded Rotary Selector Switch</a></td>
 <td>Like the rotary selector switch above, except the output of the
 selector is binary encoded.&nbsp; A 16 way selector only uses 4 I/O
 pins.</td>
 </tr>
 <tr>
-<td><a href="lcd.md"><img border="0" src="lcdicon.png" width="48" height="48"></a></td>
-<td><a href="lcd.md">LCD</a></td>
+<td><a href="lcd"><img border="0" src="lcdicon.png" width="48" height="48"></a></td>
+<td><a href="lcd">LCD</a></td>
 <td>The LCD.&nbsp; Character LCD Modules that use the HD44780U or
 compatible driver chip.&nbsp; These are your stock modules that you can
 get everywhere.&nbsp; Common sizes include 8x1, 16x2, 20x2, 40x2, 20x4.&nbsp;
@@ -230,8 +230,8 @@ There are also some 40x4 displays available which can be used by
 treating them as separate displays (they have two E pins).</td>
 </tr>
 <tr>
-<td><a href="lcd.md"><img border="0" src="lcdicon.png" width="48" height="48"></a></td>
-<td><a href="lcdspi.md">LCD SPI</a></td>
+<td><a href="lcd"><img border="0" src="lcdicon.png" width="48" height="48"></a></td>
+<td><a href="lcdspi">LCD SPI</a></td>
 <td>The LCD SPI is a non-standard custom LCD display.&nbsp; It is built
 from a 320x240 RGB TFT graphic LCD.&nbsp; The project to build it is
 documented
@@ -241,15 +241,15 @@ microcontroller, which means there is only one place to connect the
 display.</td>
 </tr>
 <tr>
-<td><a href="led.md"><img border="0" src="ledicon.png" width="48" height="48"></a></td>
-<td><a href="led.md">LED</a></td>
+<td><a href="led"><img border="0" src="ledicon.png" width="48" height="48"></a></td>
+<td><a href="led">LED</a></td>
 <td>An LED, or a single bit output.&nbsp; Be careful that you do not
 draw too much current to light LEDs or the microcontroller on the demo
 boards will be damaged.</td>
 </tr>
 <tr>
-<td><a href="bicolourled.md"><img border="0" src="bicolourledicon.png" width="48" height="48"></a></td>
-<td><a href="bicolourled.md">Bi-Colour LED</a></td>
+<td><a href="bicolourled"><img border="0" src="bicolourledicon.png" width="48" height="48"></a></td>
+<td><a href="bicolourled">Bi-Colour LED</a></td>
 <td>A bi-colour LED.&nbsp; At <a href="http://www.franksworkshop.com.au">
 Frank's Workshop</a>, a bi-colour LED is a two leg LED, with two LEDs
 inside the package with the anode of one LED connected to the cathode of
@@ -259,8 +259,8 @@ you do not draw too much current to light LEDs or the microcontroller on
 the demo boards will be damaged.</td>
 </tr>
 <tr>
-<td><a href="tricolourled.md"><img border="0" src="tricolourledicon.png" width="48" height="48"></a></td>
-<td><a href="tricolourled.md">Tri-Colour LED</a></td>
+<td><a href="tricolourled"><img border="0" src="tricolourledicon.png" width="48" height="48"></a></td>
+<td><a href="tricolourled">Tri-Colour LED</a></td>
 <td>A tri-colour LED.&nbsp; At
 <a href="http://www.franksworkshop.com.au">Frank's Workshop</a>, a tri-colour
 LED is a three leg LED, with two LEDs inside the package with either the
@@ -270,8 +270,8 @@ do not draw too much current to light LEDs or the microcontroller on the
 demo boards will be damaged.</td>
 </tr>
 <tr>
-<td><a href="rgbled.md"><img border="0" src="rgbledicon.png" width="48" height="48"></a></td>
-<td><a href="rgbled.md">RGB LED</a></td>
+<td><a href="rgbled"><img border="0" src="rgbledicon.png" width="48" height="48"></a></td>
+<td><a href="rgbled">RGB LED</a></td>
 <td>Am rgb LED.&nbsp; An RGB LED is a three LEDs in one package, a red,
 green and blue one, typically with the anodes, or the cathodes
 connnected.&nbsp; You can light one, two, or none of the LEDs
@@ -281,27 +281,27 @@ the demo boards will be damaged?&nbsp;</td>
 </tr>
 <tr>
 <td>
-<a href="dirswitch.md">
+<a href="dirswitch">
 <img border="0" src="directionalswitchicon.png" width="48" height="48"></a></td>
-<td><a href="dirswitch.md">Directional Switch (HatSwitch)</a></td>
+<td><a href="dirswitch">Directional Switch (HatSwitch)</a></td>
 <td>The directional switch, or hat switch.&nbsp; This is a controller
 that specifies direction by which buttons are being pressed.&nbsp; This
 can be disk, like on a game pad, or a joystick, like those found on
 arcade machines.</td>
 </tr>
 <tr>
-<td><a href="counter.md"><img border="0" src="timericon.png" width="47" height="48"></a></td>
-<td><a href="counter.md">Counter</a></td>
+<td><a href="counter"><img border="0" src="timericon.png" width="47" height="48"></a></td>
+<td><a href="counter">Counter</a></td>
 <td>A counter.&nbsp; This counts.</td>
 </tr>
 <tr>
-<td><a href="pwm.md"><img border="0" src="pwmicon.png" width="48" height="48"></a></td>
-<td><a href="pwm.md">PWM</a></td>
+<td><a href="pwm"><img border="0" src="pwmicon.png" width="48" height="48"></a></td>
+<td><a href="pwm">PWM</a></td>
 <td>A PWM output.</td>
 </tr>
 <tr>
-<td><a href="power.md"><img border="0" src="powericon.png" width="48" height="48"></a></td>
-<td><a href="power.md">Power Switch</a></td>
+<td><a href="power"><img border="0" src="powericon.png" width="48" height="48"></a></td>
+<td><a href="power">Power Switch</a></td>
 <td>Used to define the power the HiPower switch is connected to.</td>
 </tr>
 </table>

@@ -19,7 +19,7 @@
 (probably at90usb1286 too, but not tested).&nbsp; The cheapest, although
 not easiest to use, is the AT90USBKey.</p>
 <h3 id=at90usbkey>AT90USB Key</h3>
-<p>The <a href="at90usbkey.md">AT90USBKey</a> is made by Atmel as a
+<p>The <a href="at90usbkey">AT90USBKey</a> is made by Atmel as a
 demo board to show off the functionality of the at90usb1287.&nbsp; As a
 USB demo board it comes with chips to show off the devices ability to
 act as joystick, mouse, memory stick, and HID device.&nbsp; The biggest
