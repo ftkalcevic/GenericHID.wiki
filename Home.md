@@ -54,9 +54,8 @@ to define it.&nbsp; Click on them for large images.</p>
 	</tr>
 	<tr>
 		<td>
-<a href="at90usbkey">at90usb187</a>
-
-       </td>
+                        <a href="at90usbkey">at90usb187</a>
+               </td>
 		<td>1</td>
 		<td>This is the microcontroller that does all the work.&nbsp; It has 48 
 		multi-use I/O pins.&nbsp; Currently this is the only type supported.</td>
