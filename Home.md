@@ -1,6 +1,6 @@
 
 		
-		<ol>
+<ol>
 			<li><a href="#introduction">Introduction</li></a>
 				<ul>
 					<li><a href="#background">Background</a></li>
@@ -14,7 +14,7 @@
 			<li><a href="gettingstarted.htm">Getting Started</a></li>
 			<li><a href="samples.htm">Samples</a></li>
 			<li><a href="troubleshooting.htm">Trouble Shooting</a></li>
-		</ol>
+</ol>
 
 <h2 id=introduction>Introduction</h2>
 <p>Generic HID is a tool that allows anyone to create their own USB HID device.&nbsp; 
@@ -52,7 +52,7 @@ to define it.&nbsp; Click on them for large images.</p>
 	</tr>
 	<tr>
 		<td>
-       [at90usb187](at90usbkey.md)
+[at90usb187](at90usbkey.md)
        </td>
 		<td>1</td>
 		<td>This is the microcontroller that does all the work.&nbsp; It has 48 
