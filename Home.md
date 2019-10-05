@@ -1,14 +1,3 @@
-<html>
-<head>
-<title>Generic HID - DIY USB HID / Joystick / CNC Pendant</title>
-<link rel="stylesheet" type="text/css" href="/site.css" />
-</head>
-<body>
-<div id="mainContainer">
-<div id="topBar">
-<h1 align="center">Generic HID - DIY USB HID / Joystick / CNC Pendant</h1>
-</div>
-<div id="leftColumn"><ul id="dhtmlgoodies_listMenu"><li><a href="index.html">Home</a></li><li><a href="http://www.franksworkshop.com.au">Return to<br>Franks Workshop</a></li><li><a href="http://sourceforge.net/projects/generichid/">Return to<br>Sourceforge</a></li></ul></div><div id="mainContent">
 
 		
 		<ol>
@@ -444,8 +433,4 @@ see permission or access denied errors in the terminal windows.</p>
 	</tr>
 </table>
 		
-</div>
-</div>
-<!-- #include file="/analytics.html" -->
-</body>
-</html>
+;
