@@ -41,4 +41,3 @@ See the section on <a href="power">Power</a> for more information.</p>
 
 
 
-;

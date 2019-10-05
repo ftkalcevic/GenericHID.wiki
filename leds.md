@@ -146,4 +146,3 @@ used as indicators, not room lighting.</p>
 
 
 
-;

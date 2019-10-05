@@ -457,4 +457,3 @@ then be used to program the Generic HID with the .mcd configuration.</p>
 
 
 
-;

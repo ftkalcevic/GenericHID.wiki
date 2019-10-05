@@ -46,4 +46,3 @@ response, and adding a pull-up resistor, may cause incorrect readings.</p>
 
 
 
-;

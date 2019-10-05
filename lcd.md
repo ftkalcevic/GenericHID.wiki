@@ -109,4 +109,3 @@ The LCD back light, however, are generally power hogs.</p>
 
 
 
-;

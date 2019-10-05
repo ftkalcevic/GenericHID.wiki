@@ -40,4 +40,3 @@ See the section on <a href="hardware.htm#current">Power</a> for more information
 
 
 
-;

@@ -65,4 +65,3 @@ multiplied by 1000 to get mA.</p>
 
 
 
-;

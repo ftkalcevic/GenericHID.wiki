@@ -46,4 +46,3 @@ See the section on <a href="hardware.htm#current">Power</a> for more information
 <a href="rgbled.htm">RGB LED</a>, <a href="leds">LEDs</a> </p>
 
 
-;

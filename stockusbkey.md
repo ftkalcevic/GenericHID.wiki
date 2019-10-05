@@ -126,4 +126,3 @@ frequency and resolution.&nbsp; See <a href="timers">Timers</a> for more
 information.</p>
 
 
-;

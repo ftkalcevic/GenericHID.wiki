@@ -41,4 +41,3 @@ pin, restricting it's use to switch devices that can use the pull-up resistor.</
 
 
 
-;

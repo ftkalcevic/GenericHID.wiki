@@ -58,4 +58,3 @@ As mentioned above, industrial style dials can use a large amount of current.</i
 
 
 
-;

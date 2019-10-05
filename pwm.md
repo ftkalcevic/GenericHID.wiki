@@ -49,4 +49,3 @@ PWM output is connected to.</p>
 
 
 
-;
