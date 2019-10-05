@@ -62,7 +62,7 @@ to define it.&nbsp; Click on them for large images.</p>
 		multi-use I/O pins.&nbsp; Currently this is the only type supported.</td>
 	</tr>
 	<tr>
-		<td><a href="pot.htm">Potentiometer</a></td>
+		<td><a href="pot">Potentiometer</a></td>
 		<td>8<sup>1</sup></td>
 		<td>A potentiometer is a variable input component, typically found on a 
 		joystick axis, but the term here means any analogue input.</td>
