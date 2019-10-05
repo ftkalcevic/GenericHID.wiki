@@ -54,7 +54,7 @@ to define it.&nbsp; Click on them for large images.</p>
 	</tr>
 	<tr>
 		<td>
-<a href="at90usb187">at90usb187</a>
+<a href="at90usbkey">at90usb187</a>
 
        </td>
 		<td>1</td>
