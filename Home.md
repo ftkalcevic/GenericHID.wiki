@@ -54,7 +54,8 @@ to define it.&nbsp; Click on them for large images.</p>
 	</tr>
 	<tr>
 		<td>
-[at90usb187](at90usbkey.md)
+<a href="at90usb187">at90usb187</a>
+
        </td>
 		<td>1</td>
 		<td>This is the microcontroller that does all the work.&nbsp; It has 48 
